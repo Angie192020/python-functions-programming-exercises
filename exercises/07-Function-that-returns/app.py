@@ -5,3 +5,6 @@ def euro_to_yen(euro_value):
 	return euro_value * 161.70
 
 ####### ↓ YOUR CODE BELOW ↓ #######
+nuevacantidad = dollar_to_euro(137)
+nuevoyen = euro_to_yen(nuevacantidad)
+print(nuevoyen)
